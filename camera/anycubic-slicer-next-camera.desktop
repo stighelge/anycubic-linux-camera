@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Anycubic Slicer Next (camera)
+GenericName=3D Printing Software
+Comment=Slicer with cloud camera in the Workbench
+Icon=/opt/AnycubicSlicerNext/resources/images/AnycubicSlicer.png
+Exec=anycubic-slicer-next-camera %U
+Terminal=false
+MimeType=model/stl;model/3mf;application/vnd.ms-3mfdocument;application/prs.wavefront-obj;application/x-amf;
+Categories=Graphics;3DGraphics;Engineering;
+Keywords=3D;Printing;Slicer;slice;printer;gcode;stl;obj;
+StartupWMClass=AnycubicSlicerNext

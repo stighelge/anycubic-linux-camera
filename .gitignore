@@ -1,0 +1,8 @@
+/camera.so
+/src/
+/pkg/
+/*.tgz
+/*.pkg.tar.*
+__pycache__/
+/AGENTS.md
+/CLAUDE.md
